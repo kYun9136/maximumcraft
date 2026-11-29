@@ -1,0 +1,39 @@
+{
+  "model": "item/diamond_apple",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.diamond_apple\"}",
+    "minecraft:enchantment_glint_override": true,
+    "minecraft:food": {
+      "nutrition": 8,
+      "saturation": 12.8,
+      "is_meat": false,
+      "using_converts_to": "minecraft:air",
+      "effects": [
+        {
+          "effect": {
+            "id": "minecraft:regeneration",
+            "amplifier": 1,
+            "duration": 2400
+          },
+          "probability": 1.0
+        },
+        {
+          "effect": {
+            "id": "minecraft:absorption",
+            "amplifier": 1,
+            "duration": 2000
+          },
+          "probability": 1.0
+        },
+        {
+          "effect": {
+            "id": "minecraft:fire_resistance",
+            "amplifier": 0,
+            "duration": 12000
+          },
+          "probability": 1.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "food",
+  "key": {
+    "#": {
+      "item": "minecraft:bread"
+    }
+  },
+  "pattern": [
+    "#"
+  ],
+  "result": {
+    "id": "minecraft:bread",
+    "count": 1
+  }
+}

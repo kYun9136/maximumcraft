@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "maximumcraft:turtle"
+  },
+  "result": {
+    "id": "maximumcraft:cooked_turtle",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/wheat_bread",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.wheat_bread\"}",
+    "minecraft:food": {
+      "nutrition": 5,
+      "saturation": 8.5,
+      "is_meat": false
+    }
+  }
+}

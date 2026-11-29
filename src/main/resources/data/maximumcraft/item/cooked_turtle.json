@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/cooked_turtle",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.cooked_turtle\"}",
+    "minecraft:food": {
+      "nutrition": 6,
+      "saturation": 9.6,
+      "is_meat": true
+    }
+  }
+}

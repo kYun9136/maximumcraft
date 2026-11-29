@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "  S",
+    "SWS",
+    "SSS"
+  ],
+  "key": {
+    "S": {
+      "item": "maximumcraft:steel_ingot"
+    },
+    "W": {
+      "item": "minecraft:white_wool"
+    }
+  },
+  "result": {
+    "count": 1,
+    "id": "maximumcraft:steel_horse_armor"
+  }
+}

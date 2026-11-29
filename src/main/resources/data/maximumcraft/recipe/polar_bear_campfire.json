@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "maximumcraft:polar_bear"
+  },
+  "result": {
+    "id": "maximumcraft:cooked_polar_bear",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

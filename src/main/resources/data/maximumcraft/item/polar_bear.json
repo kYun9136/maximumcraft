@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/polar_bear",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.polar_bear\"}",
+    "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 1.8,
+      "is_meat": true
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model": "maximumcraft:item/fox",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.fox\"}",
+    "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 1.2,
+      "is_meat": true,
+      "effects": [
+        {
+          "effect": {
+            "id": "minecraft:hunger",
+            "amplifier": 0,
+            "duration": 600
+          },
+          "probability": 0.3
+        }
+      ]
+    }
+  }
+}

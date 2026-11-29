@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "ingredient": {
+    "item": "maximumcraft:camelidae"
+  },
+  "result": {
+    "id": "maximumcraft:cooked_camelidae",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

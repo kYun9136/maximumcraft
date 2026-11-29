@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "maximumcraft:wheat_grain"
+    }
+  },
+  "result": {
+    "id": "maximumcraft:wheat_bread",
+    "count": 1
+  }
+}

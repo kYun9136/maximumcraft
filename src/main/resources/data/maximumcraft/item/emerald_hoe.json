@@ -1,0 +1,8 @@
+{
+  "components": {
+    "minecraft:max_damage": 500
+  },
+  "item": {
+    "model": "maximumcraft:item/emerald_hoe"
+  }
+}

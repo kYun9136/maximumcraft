@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/banana",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.banana\"}",
+    "minecraft:food": {
+      "nutrition": 4,
+      "saturation": 8,
+      "is_meat": false
+    }
+  }
+}

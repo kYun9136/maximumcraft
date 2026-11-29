@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/chevon",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.chevon\"}",
+    "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.2,
+      "is_meat": true
+    }
+  }
+}

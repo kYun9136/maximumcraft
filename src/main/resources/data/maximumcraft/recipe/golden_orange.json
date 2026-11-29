@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:gold_nugget"
+    },
+    "X": {
+      "item": "maximumcraft:orange"
+    }
+  },
+  "result": {
+    "id": "maximumcraft:golden_orange",
+    "count": 1
+  }
+}

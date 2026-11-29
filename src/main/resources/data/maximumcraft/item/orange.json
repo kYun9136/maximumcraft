@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/orange",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.orange\"}",
+    "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.5,
+      "is_meat": false
+    }
+  }
+}

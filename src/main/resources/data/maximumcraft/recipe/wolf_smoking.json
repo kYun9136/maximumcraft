@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "maximumcraft:wolf"
+  },
+  "result": {
+    "id": "maximumcraft:cooked_wolf",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

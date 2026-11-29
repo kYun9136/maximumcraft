@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/horse_meat",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.horse_meat\"}",
+    "minecraft:food": {
+      "nutrition": 6,
+      "saturation": 3.2,
+      "is_meat": true
+    }
+  }
+}

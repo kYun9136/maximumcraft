@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smoking",
+  "category": "food",
+  "ingredient": {
+    "item": "maximumcraft:chevon"
+  },
+  "result": {
+    "id": "maximumcraft:cooked_chevon",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

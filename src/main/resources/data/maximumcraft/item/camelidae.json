@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/camelidae",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.camelidae\"}",
+    "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 1.8,
+      "is_meat": true
+    }
+  }
+}

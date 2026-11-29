@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.jk_oh.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "WolfEntityAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

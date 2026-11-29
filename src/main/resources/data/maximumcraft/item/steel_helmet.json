@@ -1,0 +1,8 @@
+{
+  "components": {
+    "minecraft:max_damage": 395
+  },
+  "item": {
+    "model": "maximumcraft:item/steel_helmet"
+  }
+}

@@ -1,0 +1,1 @@
+{  "model": "maximumcraft:item/cooked_fox",  "components": {    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.cooked_fox\"}",    "minecraft:food": {      "nutrition": 5,      "saturation": 6.0,      "is_meat": true    }  }}

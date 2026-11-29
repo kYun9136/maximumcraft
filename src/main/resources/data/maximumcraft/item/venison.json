@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/venison",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.venison\"}",
+    "minecraft:food": {
+      "nutrition": 3,
+      "saturation": 2.4,
+      "is_meat": true
+    }
+  }
+}

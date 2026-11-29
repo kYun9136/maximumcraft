@@ -1,0 +1,37 @@
+{
+  "model": "item/golden_orange",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.golden_orange\"}",
+    "minecraft:food": {
+      "nutrition": 6,
+      "saturation": 5.6,
+      "is_meat": false,
+      "effects": [
+        {
+          "effect": {
+            "id": "minecraft:regeneration",
+            "amplifier": 1,
+            "duration": 160
+          },
+          "probability": 1.0
+        },
+        {
+          "effect": {
+            "id": "minecraft:absorption",
+            "amplifier": 0,
+            "duration": 1200
+          },
+          "probability": 1.0
+        },
+        {
+          "effect": {
+            "id": "minecraft:strength",
+            "amplifier": 0,
+            "duration": 240
+          },
+          "probability": 1.0
+        }
+      ]
+    }
+  }
+}

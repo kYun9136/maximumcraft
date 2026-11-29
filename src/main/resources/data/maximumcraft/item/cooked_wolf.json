@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/cooked_wolf",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.cooked_wolf\"}",
+    "minecraft:food": {
+      "nutrition": 5,
+      "saturation": 6.0,
+      "is_meat": true
+    }
+  }
+}

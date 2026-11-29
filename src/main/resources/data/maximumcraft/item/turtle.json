@@ -1,0 +1,11 @@
+{
+  "model": "maximumcraft:item/turtle",
+  "components": {
+    "minecraft:item_name": "{\"translate\":\"item.maximumcraft.turtle\"}",
+    "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 1.2,
+      "is_meat": true
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "category": "food",
+  "ingredient": {
+    "item": "maximumcraft:horse_meat"
+  },
+  "result": {
+    "id": "maximumcraft:cooked_horse_meat",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}
